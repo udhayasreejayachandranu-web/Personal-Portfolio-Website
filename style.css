@@ -155,3 +155,158 @@ main a {
   background: #000000;
   color: #ffffff;
 }
+/* Advanced Project Grid Design */
+
+.projects-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 25px;
+}
+
+.projects-container h2 {
+    text-align: center;
+    font-size: 30px;
+    color: #163b65;
+    margin-bottom: 30px;
+}
+
+/* CSS GRID */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* Project Cards */
+
+.project-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+}
+
+.project-card h3 {
+    color: #163b65;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: #555;
+    margin-bottom: 12px;
+    line-height: 1.7;
+}
+/* Mobile Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-container {
+        padding: 15px;
+        margin: 20px auto;
+    }
+
+    .project-card {
+        padding: 20px;
+    }
+
+    header {
+        padding: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+}
+
+/* Small Mobile Screens */
+
+@media screen and (max-width: 480px) {
+
+    .projects-container h2 {
+        font-size: 24px;
+    }
+
+    .project-card {
+        padding: 15px;
+    }
+
+    .project-card h3 {
+        font-size: 18px;
+    }
+
+}
+/* CSS VARIABLES - LIGHT MODE */
+
+:root {
+    --bg-color: #f4f7fb;
+    --text-color: #222222;
+    --card-color: #ffffff;
+    --primary-color: #163b65;
+    --border-color: #dddddd;
+}
+
+/* DARK MODE */
+
+[data-theme="dark"] {
+    --bg-color: #121212;
+    --text-color: #ffffff;
+    --card-color: #1e1e1e;
+    --primary-color: #64b5f6;
+    --border-color: #444444;
+}
+
+/* APPLY THEME COLORS */
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+header {
+    background-color: var(--primary-color);
+}
+
+main {
+    background-color: var(--card-color);
+    color: var(--text-color);
+}
+
+footer {
+    color: var(--text-color);
+}
+
+.project-card {
+    background-color: var(--card-color);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+}
+
+.project-card h3 {
+    color: var(--primary-color);
+}
+
+.projects-container h2 {
+    color: var(--primary-color);
+}

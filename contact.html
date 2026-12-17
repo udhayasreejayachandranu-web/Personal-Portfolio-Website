@@ -18,9 +18,28 @@
         <a href="projects.html">Projects</a>
         <a href="contact.html">Contact</a>
     </nav>
+    <button id="theme-toggle">🌙 Dark Mode</button>
 </header>
 
 <main>
+    <main>
+    <h2>Contact Me</h2>
+
+    <form id="contact-form">
+        <label>Name:</label>
+        <input type="text" id="name" required>
+
+        <label>Email:</label>
+        <input type="email" id="email" required>
+
+        <label>Message:</label>
+        <textarea id="message" required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+    <p id="form-status"></p>
+</main>
     <section>
         <h2>Get In Touch</h2>
         <p>Feel free to contact me.</p>
@@ -45,6 +64,6 @@
 <footer>
     <p>© 2026 My Portfolio</p>
 </footer>
-
+<script src="script.js"></script>
 </body>
 </html>
